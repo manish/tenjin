@@ -13,10 +13,11 @@ management, scheduling, and user programs.
 See the [Roadmap](https://github.com/manish/tenjin/wiki/Roadmap) for the full
 30-step plan.
 
-## Open decisions
+## How we build it
 
-- **Language:** C or Rust
-- **Way of working:** who writes each step
+- **Language:** C, with small pieces of arm64 assembly where C can't reach
+- **Team:** Manish decides what to build next; Claude writes the code and
+  explains the OS concept behind each piece along the way
 
 ## License
 
